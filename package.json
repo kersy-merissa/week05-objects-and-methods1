@@ -5,7 +5,7 @@
   "main": "day2.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "node day2.js"
+    "start": "node init && node day2.js"
   },
   "author": "Merissa",
   "license": "ISC",

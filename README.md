@@ -1,4 +1,3 @@
-cat > README.md <<'EOF'
 # Week 5 · Day 2 — Student Records: Objects in Practice
 
 Classwork for **Advanced Frontend Web Development**, Week 5 (Modern JavaScript & Asynchronous Programming), Day 2: Objects & Object Methods.
@@ -11,7 +10,7 @@ Classwork for **Advanced Frontend Web Development**, Week 5 (Modern JavaScript &
 Requires **Node.js 21 or newer** (needed for `Object.groupBy`). Check with `node -v`.
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/week05-objects-and-methods1.git
+git clone https://github.com/kersy-merissa/week05-objects-and-methods1.git
 cd week05-objects-and-methods1
 npm start
 ```
@@ -66,5 +65,3 @@ week05-objects-and-methods1/
 ├── package.json   ← project info + "npm start" script
 ├── README.md      ← this file
 └── .gitignore     ← files Git should not upload
-```
-EOF

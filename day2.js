@@ -7,13 +7,13 @@ console.log("===== PART 1 — Single object =====")
 
 // Step 1: Create a profile object
 const profile = {
-  name: "Aline Uwase",
+  name: "Merissa",
   age: 22,
   city: "Kigali",
   skills: ["HTML", "CSS", "Tailwind", "JavaScript"],
   social: {
-    github: "github.com/alineuwase",
-    linkedin: "linkedin.com/in/alineuwase",
+    github: "github.com/kersy-merissa",
+    linkedin: "linkedin.com/in/kersy-merissa",
   },
   introduce() {
     return `Hi, I'm ${this.name}, ${this.age} years old from ${this.city}. I know ${this.skills.join(", ")}.`
